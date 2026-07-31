@@ -1,0 +1,18 @@
+.{
+    .name = .m_hamilton_arc,
+    .version = "0.0.0",
+    .fingerprint = 0xfcb12fda3169f138,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .m_modbus = .{
+            .path = "../m_modbus",
+        },
+    },
+    .paths = .{
+        "README.md",
+        "build.zig",
+        "build.zig.zon",
+        "examples",
+        "src",
+    },
+}

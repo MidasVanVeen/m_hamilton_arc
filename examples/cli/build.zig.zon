@@ -1,0 +1,19 @@
+.{
+    .name = .m_hamilton_arc_cli,
+    .version = "0.0.0",
+    .fingerprint = 0x36b03128caa6e0d6,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .m_hamilton_arc = .{
+            .path = "../..",
+        },
+        .examples_common = .{
+            .path = "../../examples/common",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
