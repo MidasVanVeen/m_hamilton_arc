@@ -5,7 +5,8 @@
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .m_modbus = .{
-            .path = "../m_modbus",
+            .url = "git+https://github.com/MidasVanVeen/m_modbus#0d10527a4efd34bf419e1b39f32910dd23ec669a",
+            .hash = "m_modbus-0.0.0-vA5vVteQAQDD41eW1CdnmI2f_gGC1V0vMVQrn-cmMjWS",
         },
     },
     .paths = .{
